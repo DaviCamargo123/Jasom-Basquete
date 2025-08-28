@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jayson Tatum — Perfil Completo</title>
+  <meta name="description" content="Site profissional sobre Jayson Tatum: biografia, carreira, estatísticas, prêmios, galeria e curiosidades.">
+  <meta name="theme-color" content="#007A33" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Pular para o conteúdo</a>
+
+  <header class="site-header" role="banner">
+    <div class="container header-grid">
+      <a class="brand" href="#home" aria-label="Jayson Tatum — ir para o início">
+        <img src="assets/images/logo.svg" alt="" aria-hidden="true" />
+        <span class="brand-text">Jayson Tatum</span>
+      </a>
+
+      <nav class="nav" role="navigation" aria-label="Navegação principal">
+        <button id="btn-menu" class="hamburger" aria-expanded="false" aria-controls="primary-menu" aria-label="Abrir menu">
+          <span></span><span></span><span></span>
+        </button>
+        <ul id="primary-menu" class="menu">
+          <li><a href="#home" data-nav>Home</a></li>
+          <li><a href="#bio" data-nav>Biografia</a></li>
+          <li><a href="#carreira" data-nav>Carreira</a></li>
+          <li><a href="#estatisticas" data-nav>Estatísticas</a></li>
+          <li><a href="#premios" data-nav>Prêmios</a></li>
+          <li><a href="#galeria" data-nav>Galeria</a></li>
+          <li><a href="#contato" data-nav>Contato</a></li>
+        </ul>
+      </nav>
+
+      <div class="actions">
+        <button id="toggle-contrast" class="action-btn" aria-pressed="false" title="Alto contraste">⚫</button>
+        <button id="toggle-theme" class="action-btn" aria-pressed="false" title="Alternar modo">🌙</button>
+        <label class="font-label" for="font-range">A</label>
+        <input id="font-range" type="range" min="90" max="120" value="100" step="5" aria-label="Ajustar tamanho da fonte">
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <!-- HERO -->
+    <section id="home" class="hero" aria-labelledby="hero-title">
+      <div class="hero-inner container">
+        <div class="hero-copy">
+          <h1 id="hero-title">Jayson Tatum</h1>
+          <p class="tagline">Ala dos Boston Celtics — criação, arremesso e liderança. Perfil completo com carreira, estatísticas e momentos.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#estatisticas">Ver estatísticas</a>
+            <a class="btn btn-ghost" href="#carreira">Linha do tempo</a>
+          </div>
+          <ul class="meta">
+            <li><strong>Posição</strong> Ala</li>
+            <li><strong>Altura</strong> 2,03 m</li>
+            <li><strong>Draft</strong> 2017 — 3ª escolha</li>
+          </ul>
+        </div>
+
+        <figure class="hero-figure" role="img" aria-label="Jayson Tatum em ação">
+          <img src="assets/images/hero-tatum.jpg" alt="Jayson Tatum arremessando" width="800" height="533">
+          <figcaption>Foto ilustrativa — substitua por imagem com direitos de uso.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- BIO -->
+    <section id="bio" class="section container" aria-labelledby="bio-title">
+      <h2 id="bio-title">Biografia</h2>
+      <div class="bio-grid">
+        <article class="bio-text">
+          <p class="lead">Jayson Christopher Tatum nasceu em 3 de março de 1998 em St. Louis, Missouri. Destacou-se no ensino médio e em Duke antes de ser selecionado como 3ª escolha no Draft de 2017 pelo Boston Celtics. Tornou-se rapidamente uma peça-chave da franquia.</p>
+          <p>Ao longo dos anos, Tatum aprimorou seu jogo: virou um arremessador confiável, desenvolveu capacidade de criação para os companheiros e assumiu liderança em momentos decisivos, especialmente durante os playoffs.</p>
+          <a class="read-more" href="#carreira">Ver linha do tempo da carreira →</a>
+        </article>
+
+        <aside class="bio-aside" aria-labelledby="timeline-label">
+          <h3 id="timeline-label">Linha do tempo</h3>
+          <ol class="mini-timeline">
+            <li><time datetime="1998">1998</time> — Nascimento em St. Louis, Missouri.</li>
+            <li><time datetime="2016">2016</time> — Uma temporada em Duke University.</li>
+            <li><time datetime="2017">2017</time> — Draft: 3ª escolha pelo Boston Celtics.</li>
+            <li><time datetime="2018">2018</time> — All-Rookie First Team.</li>
+            <li><time datetime="2024">2024</time> — Campeão da NBA com Celtics.</li>
+          </ol>
+        </aside>
+      </div>
+    </section>
+
+    <!-- CARREIRA -->
+    <section id="carreira" class="section alt" aria-labelledby="carreira-title">
+      <div class="container">
+        <h2 id="carreira-title">Carreira</h2>
+        <p class="lead">Detalhes dos anos na NBA e marcos mais importantes.</p>
+        <div class="cards-grid">
+          <!-- Season card example -->
+          <article class="season-card" tabindex="0">
+            <header><h4>2017–18</h4><span class="muted">Rookie</span></header>
+            <p>Entrada consistente na rotação dos Celtics, evolução como finalizador.</p>
+            <ul class="season-stats">
+              <li><strong>PPG</strong> 13.9</li>
+              <li><strong>RPG</strong> 5.0</li>
+              <li><strong>APG</strong> 1.6</li>
+            </ul>
+          </article>
+
+          <article class="season-card" tabindex="0">
+            <header><h4>2019–20</h4><span class="muted">Ascensão</span></header>
+            <p>Estabeleceu-se como titular e principal opção ofensiva.</p>
+            <ul class="season-stats">
+              <li><strong>PPG</strong> 23.4</li>
+              <li><strong>RPG</strong> 7.0</li>
+              <li><strong>APG</strong> 3.0</li>
+            </ul>
+          </article>
+
+          <article class="season-card" tabindex="0">
+            <header><h4>2021–22</h4><span class="muted">Maturidade</span></header>
+            <p>Período de consolidação com performances de alto nível.</p>
+            <ul class="season-stats">
+              <li><strong>PPG</strong> 26.9</li>
+              <li><strong>RPG</strong> 7.1</li>
+              <li><strong>APG</strong> 4.4</li>
+            </ul>
+          </article>
+
+          <article class="season-card" tabindex="0">
+            <header><h4>2023–24</h4><span class="muted">Campeão</span></header>
+            <p>Conquista do título da NBA e liderança em momentos decisivos.</p>
+            <ul class="season-stats">
+              <li><strong>PPG</strong> 26.9</li>
+              <li><strong>RPG</strong> 8.1</li>
+              <li><strong>APG</strong> 4.9</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <section id="estatisticas" class="section container" aria-labelledby="estat-title">
+      <h2 id="estat-title">Estatísticas</h2>
+      <p class="lead">Resumo visual das principais médias e evolução ao longo das temporadas.</p>
+
+      <div class="stats-top">
+        <div class="big-stat">
+          <span class="num" data-target="26.8">0</span>
+          <span class="label">Pontos por jogo (últ. temporada)</span>
+        </div>
+        <div class="big-stat">
+          <span class="num" data-target="8.7">0</span>
+          <span class="label">Rebotes por jogo</span>
+        </div>
+        <div class="big-stat">
+          <span class="num" data-target="6.0">0</span>
+          <span class="label">Assistências por jogo</span>
+        </div>
+      </div>
+
+      <h3>Evolução (PPG)</h3>
+      <div class="bar-chart" role="img" aria-label="Gráfico de barras mostrando pontos por temporada">
+        <div class="bar" style="--val:14"><span>2017–18</span><b style="height:14%"></b><small>13.9</small></div>
+        <div class="bar" style="--val:23"><span>2019–20</span><b style="height:23%"></b><small>23.4</small></div>
+        <div class="bar" style="--val:27"><span>2021–22</span><b style="height:27%"></b><small>26.9</small></div>
+        <div class="bar" style="--val:27"><span>2023–24</span><b style="height:27%"></b><small>26.9</small></div>
+      </div>
+    </section>
+
+    <!-- AWARDS -->
+    <section id="premios" class="section alt" aria-labelledby="premios-title">
+      <div class="container">
+        <h2 id="premios-title">Prêmios e Conquistas</h2>
+        <div class="awards">
+          <div class="award-card">
+            <div class="icon">🏆</div>
+            <h4>Campeão NBA</h4>
+            <p>2024 — Boston Celtics</p>
+          </div>
+          <div class="award-card">
+            <div class="icon">⭐</div>
+            <h4>All-Star</h4>
+            <p>Múltiplas convocações</p>
+          </div>
+          <div class="award-card">
+            <div class="icon">📝</div>
+            <h4>All-NBA</h4>
+            <p>Seleção entre os melhores da liga</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="galeria" class="section container" aria-labelledby="galeria-title">
+      <h2 id="galeria-title">Galeria</h2>
+      <p class="lead">Fotos e vídeos — clique para ampliar.</p>
+      <div class="gallery-grid" role="list">
+        <figure class="gallery-item" role="listitem">
+          <img src="assets/images/tatum-1.jpg" alt="Tatum arremessando" loading="lazy" tabindex="0">
+        </figure>
+        <figure class="gallery-item" role="listitem">
+          <img src="assets/images/tatum-2.jpg" alt="Tatum comemorando" loading="lazy" tabindex="0">
+        </figure>
+        <figure class="gallery-item" role="listitem">
+          <img src="assets/images/tatum-3.jpg" alt="Tatum em defesa" loading="lazy" tabindex="0">
+        </figure>
+      </div>
+
+      <div class="video-wrapper">
+        <iframe title="Highlights de Jayson Tatum" width="100%" height="360" src="https://www.youtube-nocookie.com/embed/3x2vQ0q3WVM" frameborder="0" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contato" class="section" aria-labelledby="contato-title">
+      <div class="container">
+        <h2 id="contato-title">Contato & Newsletter</h2>
+        <form class="newsletter" aria-labelledby="contato-title">
+          <label for="email">E-mail</label>
+          <input id="email" name="email" type="email" placeholder="seu@exemplo.com" required>
+          <button type="submit" class="btn btn-primary">Assinar</button>
+          <p id="newsletter-feedback" role="status" aria-live="polite" class="helper"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>Jayson Tatum — Perfil</strong>
+        <p>Projeto para estudos e portfólio. Substitua imagens por conteúdo com direitos apropriados.</p>
+      </div>
+      <nav aria-label="Links úteis">
+        <ul class="footer-links">
+          <li><a href="https://www.basketball-reference.com/players/t/tatumja01.html" target="_blank" rel="noopener">Basketball-Reference</a></li>
+          <li><a href="https://www.espn.com/nba/player/_/id/4065648/jayson-tatum" target="_blank" rel="noopener">ESPN</a></li>
+          <li><a href="https://www.celtics.com" target="_blank" rel="noopener">Boston Celtics</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox" aria-hidden="true" role="dialog" aria-label="Visualizador de imagem">
+    <button class="lightbox-close" aria-label="Fechar">✕</button>
+    <img id="lightbox-img" src="" alt="">
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
